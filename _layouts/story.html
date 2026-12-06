@@ -11,8 +11,8 @@ layout: default
   <header class="story__head{% unless page.image %} story__head--plain{% endunless %}">
     <p class="story__topic"><a href="{{ c.url | relative_url }}">{% include blaze.html color=c.blaze %}{{ c.title }}</a></p>
     <h1 class="sign">{{ page.title }}</h1>
-    {%- if page.date or page.byline %}
-    <p class="story__meta">{% if page.byline %}{{ page.byline }}{% endif %}{% if page.date and page.byline %}, {% endif %}{% if page.date %}<time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% endif %}</p>
+    {%- if page.released or page.byline %}
+    <p class="story__meta">{% if page.byline %}{{ page.byline }}{% endif %}{% if page.released and page.byline %}, {% endif %}{% if page.released %}<time datetime="{{ page.released | date: '%Y-%m-%d' }}">{{ page.released | date: "%B %-d, %Y" }}</time>{% endif %}</p>
     {%- endif %}
     {%- if page.deck %}<p class="story__deck">{{ page.deck }}</p>{% endif %}
   </header>

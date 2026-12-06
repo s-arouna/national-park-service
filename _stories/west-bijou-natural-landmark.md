@@ -2,7 +2,7 @@
 title: West Bijou Site named a national natural landmark
 topic: environment
 order: 6
-date: 2016-11-17
+released: 2016-11-17
 byline: Jeffrey Olson, National Park Service
 summary: A thin band of sediment in eastern Colorado records the extinction of the dinosaurs. In 2016 it became the 599th national natural landmark.
 ---

@@ -18,7 +18,7 @@ layout: default
       {%- if s.image %}{% include image.html name=s.image alt=s.alt sizes="(min-width: 48rem) 40vw, 100vw" class="story-card__img" %}{% endif %}
       <div class="story-card__body">
         <h3><a href="{{ s.url | relative_url }}">{{ s.title }}</a></h3>
-        {%- if s.date %}<p class="story-card__date"><time datetime="{{ s.date | date: '%Y-%m-%d' }}">{{ s.date | date: "%B %-d, %Y" }}</time></p>{% endif %}
+        {%- if s.released %}<p class="story-card__date"><time datetime="{{ s.released | date: '%Y-%m-%d' }}">{{ s.released | date: "%B %-d, %Y" }}</time></p>{% endif %}
         <p>{{ s.summary }}</p>
       </div>
     </li>

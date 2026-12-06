@@ -2,7 +2,7 @@
 title: The Mobile-Tensaw Delta shares its secrets
 topic: environment
 order: 7
-date: 2016-12-19
+released: 2016-12-19
 byline: Jeffrey Olson, National Park Service
 summary: A little-known wilderness an hour from Mobile, Alabama, holds more species of oaks, mussels, crayfish, lizards and turtles than anywhere comparable in North America.
 ---
