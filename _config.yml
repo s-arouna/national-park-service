@@ -1,15 +1,34 @@
+title: National Park Service redesign
+description: A design project by Samad Arouna that reorganizes National Park Service stories about the environment, people, animals and history of America's parks.
+author: Samad Arouna
+lang: en
+url: ""
+baseurl: ""
 
-# Site settings
-title: Your awesome title
-description: A starter site
-baseurl: "/web1-jekyll" # folder where your site lives, e.g. /web1-sp - needs to start with a slash
-
-# Build settings
 markdown: kramdown
+permalink: pretty
 
-defaults:  
-  # settings for pages unless an alternative is specified
+collections:
+  stories:
+    output: true
+    permalink: /stories/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: stories
+    values:
+      layout: story
   - scope:
       path: ""
     values:
-      layout: "page"
+      layout: default
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vercel.json
+  - vendor
+  - node_modules

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- if page.title %}
+  <title>{{ page.title | strip_html }} | {{ site.title }}</title>
+  {%- else %}
+  <title>{{ site.title }}</title>
+  {%- endif %}
+  <meta name="description" content="{{ page.summary | default: site.description | strip_html | escape }}">
+  <meta name="author" content="{{ site.author }}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page.summary | default: site.description | strip_html | escape }}">
+  {%- assign og = page.image | default: 'trail' %}
+  <meta property="og:image" content="{{ '/assets/img/' | append: og | append: '-1600.webp' | absolute_url }}">
+  <meta name="theme-color" content="#1f3b2c">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body class="{{ page.body_class | default: 'page' }}">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="wordmark" href="{{ '/' | relative_url }}">National Park Service <span>redesign</span></a>
+    <nav class="topics" aria-label="Topics">
+      <ul>
+        {%- for c in site.data.categories %}
+        <li><a href="{{ c.url | relative_url }}"{% if page.url == c.url or page.topic == c.key %} aria-current="{% if page.url == c.url %}page{% else %}true{% endif %}"{% endif %}>{% include blaze.html color=c.blaze %}{{ c.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  <footer class="colophon">
+    <p><strong>This is a design project, not an official website.</strong> Samad Arouna designed it in 2019 as a redesign of National Park Service content and rebuilt it in 2026. It is not affiliated with or endorsed by the National Park Service. Text comes from public pages on <a href="https://www.nps.gov">nps.gov</a>. For park information and alerts, visit nps.gov.</p>
+    <p class="colophon__meta">Built with Jekyll. Set in Overpass and Source Serif.</p>
+  </footer>
+</body>
+</html>

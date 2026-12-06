@@ -1,0 +1,43 @@
+---
+layout: default
+---
+{%- assign c = site.data.categories | where: "key", page.topic | first %}
+{%- assign stories = site.stories | where: "topic", page.topic | sort: "order" %}
+{%- assign notes = site.data.notes | where: "topic", page.topic %}
+<header class="page-head">
+  <h1 class="sign">{% include blaze.html color=c.blaze %}{{ c.title }}</h1>
+  <p class="page-head__intro">{{ c.intro }}</p>
+</header>
+
+{%- if stories.size > 0 %}
+<section class="stories" aria-labelledby="stories-title">
+  <h2 id="stories-title" class="section-title">Stories</h2>
+  <ul class="story-list">
+    {%- for s in stories %}
+    <li class="story-card{% unless s.image %} story-card--text{% endunless %}">
+      {%- if s.image %}{% include image.html name=s.image alt=s.alt sizes="(min-width: 48rem) 40vw, 100vw" class="story-card__img" %}{% endif %}
+      <div class="story-card__body">
+        <h3><a href="{{ s.url | relative_url }}">{{ s.title }}</a></h3>
+        {%- if s.date %}<p class="story-card__date"><time datetime="{{ s.date | date: '%Y-%m-%d' }}">{{ s.date | date: "%B %-d, %Y" }}</time></p>{% endif %}
+        <p>{{ s.summary }}</p>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
+
+{%- if notes.size > 0 %}
+<section class="notes" aria-labelledby="notes-title">
+  <h2 id="notes-title" class="section-title">Field notes</h2>
+  <ul class="note-list">
+    {%- for n in notes %}
+    <li class="note">
+      {% include image.html name=n.image alt=n.alt sizes="(min-width: 48rem) 30vw, 100vw" class="note__img" %}
+      <h3>{{ n.title }}</h3>
+      <p>{{ n.summary }}</p>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}

@@ -1,0 +1,54 @@
+# Short field notes: shown on a topic page as a card, without a page of their own.
+- topic: environment
+  title: Hydrology
+  image: dock
+  alt: A wooden dock running out into a clear mountain lake
+  summary: Hydrology is the study of how water occurs and moves through the environment. Water takes many forms and is always on the move, and as it interacts with its surroundings it can change habitats and resources in different ways.
+
+- topic: animals
+  title: Staying safe around bears
+  image: bear
+  alt: A brown bear sitting in shallow water
+  summary: Seeing a bear in the wild is a special moment, but bears in national parks are wild and can be dangerous. Running away or climbing a tree can trigger a bear's hunting instinct. If a bear charges, hold your ground, since most charges are bluffs. If a bear does attack, the usual advice is to curl up to protect your vital organs and appear non-threatening.
+
+- topic: animals
+  title: Hiking in bear country
+  image: bear-sign
+  alt: A yellow warning sign on a trail post reading "Bear frequenting area"
+  summary: Be alert on the trail and always watch for bears. Look for fresh tracks, scat, torn-up logs, digging, fresh claw marks on trees, and carrion in the area.
+
+- topic: animals
+  title: "Bison Bellows: the winter survivor"
+  image: bison
+  alt: Close-up of a bison's head and dark winter coat
+  summary: Every mid-winter, snow blankets the northern Great Plains, temperatures drop well below zero and the wind howls, yet bison stay alive and well. They have evolved digestive, physiological and behavioral strategies to survive some of the harshest weather in North America.
+
+- topic: animals
+  title: What is a pollinator?
+  image: bee
+  alt: A honeybee gathering pollen from a yellow flower
+  summary: A pollinator is anything that carries pollen from the male part of a flower (the stamen) to the female part (the stigma) of the same or another flower. That movement must happen for a plant to produce fruit, seeds and young plants. Bees, wasps, moths, butterflies, birds, flies and small mammals, including bats, all do this work.
+
+- topic: animals
+  title: A world of wildlife
+  image: opossum
+  alt: An opossum perched on a snowy branch
+  summary: From the smallest mouse to a giant grizzly bear, national parks are home to animals of all shapes and sizes.
+
+- topic: people
+  title: Benefits of hiking
+  image: hiker
+  alt: A hiker walking a narrow trail through a tall forest
+  summary: Warm sunshine on your face, wind rushing through the trees overhead, and soft earth under your boots. These moments are not only enjoyable, they are good for you, too.
+
+- topic: people
+  title: Alcatraz Island
+  image: golden-gate
+  alt: The Golden Gate Bridge in morning fog over San Francisco Bay
+  summary: When we hear the word Alcatraz, we usually think of its federal inmates, such as Al Capone and Robert Stroud. Their stories are only part of the island's long history.
+
+- topic: history
+  title: Memorial history
+  image: dedication
+  alt: Archival photo of a crowd in hats and coats at an outdoor ceremony
+  summary: Getting the project underway was a challenge all by itself. Once Doane Robinson and others had found a sculptor, Gutzon Borglum, they still had to get permission to do the carving.

@@ -1,0 +1,32 @@
+# One entry per topic. The order here is the order on the home page and in the menu.
+- key: environment
+  title: Environment
+  url: /environment/
+  blaze: moss
+  image: hot-spring
+  alt: Steam rising from a rainbow-ringed hot spring, seen from the air
+  intro: Water above and below the ground, and how parks watch over it.
+
+- key: people
+  title: People
+  url: /people/
+  blaze: ochre
+  image: half-dome
+  alt: Sunset light on the granite walls of Yosemite Valley
+  intro: The people who made these lands home, and the people who visit them now.
+
+- key: animals
+  title: Animals
+  url: /animals/
+  blaze: rust
+  image: bison
+  alt: Close-up of a bison's head and dark winter coat
+  intro: Sharing the trail with bears, bison, and the pollinators that keep parks in bloom.
+
+- key: history
+  title: History
+  url: /history/
+  blaze: slate
+  image: mount-rushmore
+  alt: The four carved faces of Mount Rushmore against a blue sky
+  intro: How the parks, and the monuments inside them, came to be.

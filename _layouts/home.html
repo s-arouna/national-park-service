@@ -1,0 +1,34 @@
+---
+layout: default
+---
+<section class="hero">
+  {% include image.html name="trail" alt="Sunlight streaming through the trees onto a dirt road in a forest" class="hero__img" eager=true %}
+  <div class="hero__sign">
+    <h1 class="sign sign--xl">National Park Service</h1>
+    <p class="hero__lede">Stories from America's parks, organized by what you came to explore.</p>
+  </div>
+</section>
+
+<section class="intro">
+  {{ content }}
+</section>
+
+<section class="trailheads" aria-labelledby="trailheads-title">
+  <h2 id="trailheads-title" class="section-title">Choose a trail</h2>
+  <ul class="trailheads__list">
+    {%- for c in site.data.categories %}
+    {%- assign stories = site.stories | where: "topic", c.key %}
+    {%- assign notes = site.data.notes | where: "topic", c.key %}
+    <li class="trailhead">
+      <a href="{{ c.url | relative_url }}">
+        {% include image.html name=c.image alt=c.alt sizes="(min-width: 60rem) 50vw, 100vw" class="trailhead__img" %}
+        <span class="trailhead__label">
+          <span class="trailhead__name">{% include blaze.html color=c.blaze %}{{ c.title }}</span>
+          <span class="trailhead__intro">{{ c.intro }}</span>
+          <span class="trailhead__count">{{ stories.size | plus: notes.size }} stories</span>
+        </span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
