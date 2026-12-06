@@ -2,7 +2,7 @@ title: National Park Service redesign
 description: A design project by Samad Arouna that reorganizes National Park Service stories about the environment, people, animals and history of America's parks.
 author: Samad Arouna
 lang: en
-url: ""
+url: "https://national-park-service.vercel.app"
 baseurl: ""
 
 markdown: kramdown
